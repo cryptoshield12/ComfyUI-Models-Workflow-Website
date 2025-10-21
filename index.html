@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComfyUI Models & Workflow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🎬 ComfyUI Models & Workflow</h1>
+            <nav class="nav">
+                <a href="#models" class="nav-link">Models</a>
+                <a href="#resources" class="nav-link">Resources</a>
+                <a href="#nodes" class="nav-link">Nodes</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Complete Guide to ComfyUI Models & Workflow</h2>
+            <p>Learn how to set up and use the latest models for ComfyUI. Check Episode 58 on <a href="https://www.youtube.com/@pixaroma" target="_blank" class="link-highlight">YouTube</a> to learn more about this episode.</p>
+            <p class="note">Also check <strong>Episode 55</strong> to learn how to use Sage Attention <a href="https://www.youtube.com/watch?v=CgLL5aoEX-s" target="_blank" class="link-highlight">HERE</a></p>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="models-section">
+        <div class="container">
+            <h2>🟣 Models Required</h2>
+            
+            <!-- Unet Loader GGUF -->
+            <div class="model-card">
+                <div class="model-header">
+                    <h3>🟣 Unet Loader GGUF</h3>
+                </div>
+                <div class="model-content">
+                    <p>Download <strong>Wan2.2-T2V-A14B-LowNoise-Q8_0.gguf</strong> from <a href="https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-T2V-A14B-LowNoise-Q8_0.gguf?download=true" target="_blank" class="btn-download">Download</a></p>
+                    <p class="note">Or download <strong>Different Q version</strong> depending on your VRAM from <a href="https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF/tree/main/LowNoise" target="_blank" class="link-highlight">HERE</a></p>
+                    <p class="path">📁 <strong>Place in:</strong> <code>ComfyUI/models/diffusion_models</code></p>
+                </div>
+            </div>
+
+            <!-- Load CLIP -->
+            <div class="model-card">
+                <div class="model-header">
+                    <h3>🟣 Load CLIP</h3>
+                </div>
+                <div class="model-content">
+                    <p>Download <strong>umt5_xxl_fp8_e4m3fn_scaled.safetensors</strong> from <a href="https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors?download=true" target="_blank" class="btn-download">Download</a></p>
+                    <p class="path">📁 <strong>Place in:</strong> <code>ComfyUI/models/text_encoders</code></p>
+                </div>
+            </div>
+
+            <!-- Load VAE -->
+            <div class="model-card">
+                <div class="model-header">
+                    <h3>🟣 Load VAE</h3>
+                </div>
+                <div class="model-content">
+                    <p>Download <strong>wan_2.1_vae.safetensors</strong> from <a href="https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors?download=true" target="_blank" class="btn-download">Download</a></p>
+                    <p class="path">📁 <strong>Place in:</strong> <code>ComfyUI/models/vae</code></p>
+                </div>
+            </div>
+
+            <!-- Power Lora Loader -->
+            <div class="model-card">
+                <div class="model-header">
+                    <h3>🟣 Power Lora Loader</h3>
+                </div>
+                <div class="model-content">
+                    <p>Download <strong>low_noise_model.safetensors</strong> from <a href="https://huggingface.co/lightx2v/Wan2.2-Lightning/resolve/main/Wan2.2-T2V-A14B-4steps-lora-rank64-Seko-V1.1/low_noise_model.safetensors?download=true" target="_blank" class="btn-download">Download</a></p>
+                    <p class="path">📁 <strong>Place in:</strong> <code>ComfyUI/models/loras</code></p>
+                    <p class="note">More about Wan2.2-T2V-A14B-4steps-lora-rank64-Seko-V1.1 lora <a href="https://huggingface.co/lightx2v/Wan2.2-Lightning/tree/main/Wan2.2-T2V-A14B-4steps-lora-rank64-Seko-V1.1" target="_blank" class="link-highlight">HERE</a></p>
+                </div>
+            </div>
+
+            <!-- Load Upscale Model -->
+            <div class="model-card">
+                <div class="model-header">
+                    <h3>🆙 Load Upscale Model</h3>
+                </div>
+                <div class="model-content">
+                    <p>Download <strong>4x_NMKD-Siax_200k.pth</strong> from <a href="https://huggingface.co/Akumetsu971/SD_Anime_Futuristic_Armor/resolve/main/4x_NMKD-Siax_200k.pth?download=true" target="_blank" class="btn-download">Download</a></p>
+                    <p class="path">📁 <strong>Place in:</strong> <code>ComfyUI/models/upscale_models</code></p>
+                    <p class="note">You can also find more models in the <strong>Manager</strong> > <strong>Models Manager</strong>. From the <strong>Type</strong> dropdown, select <strong>Upscale</strong> and try models like <strong>4x-UltraSharp</strong> or <strong>4x-AnimeSharp</strong>, depending on the type of image you're generating.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nodes Section -->
+    <section id="nodes" class="nodes-section">
+        <div class="container">
+            <h2>🧩 Nodes Installed from Manager</h2>
+            <div class="nodes-grid">
+                <div class="node-item">
+                    <span class="node-badge">✓</span>
+                    <p>ComfyUI-GGUF</p>
+                </div>
+                <div class="node-item">
+                    <span class="node-badge">✓</span>
+                    <p>ComfyUI-KJNodes</p>
+                </div>
+                <div class="node-item">
+                    <span class="node-badge">✓</span>
+                    <p>rgthree-comfy</p>
+                </div>
+                <div class="node-item">
+                    <span class="node-badge">✓</span>
+                    <p>ControlAltAI_Nodes</p>
+                </div>
+                <div class="node-item">
+                    <span class="node-badge">✓</span>
+                    <p>ComfyUI-Easy-Use</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2>📚 Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">🎥</div>
+                    <h3>Tutorials</h3>
+                    <p>Learn from comprehensive video tutorials on the Pixaroma YouTube Channel</p>
+                    <a href="https://www.youtube.com/@pixaroma" target="_blank" class="btn-primary">Visit Channel</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">💬</div>
+                    <h3>Community Discord</h3>
+                    <p>Join our active community to discuss, share, and get help from other users</p>
+                    <a href="https://discord.com/invite/gggpkVgBf3" target="_blank" class="btn-primary">Join Discord</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 ComfyUI Models & Workflow Guide. Created with ❤️ for the community.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
